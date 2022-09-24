@@ -63,7 +63,7 @@
 
 # 2. Projeto Orientado a Objetos
 ## 2.1 Diagrama de Classes Principal
-![diagrama-classes](https://user-images.githubusercontent.com/53944685/191991089-75340c15-2b8f-486b-beb9-346473c7797b.png)
+![image](https://user-images.githubusercontent.com/53944685/192073528-51496439-1490-40e5-93e1-f1fef5194635.png)
 
 ## 2.2 Diagrama de classes de integração
 ![classes-interacao](https://user-images.githubusercontent.com/53944685/191991591-79e90a1b-33ef-46eb-bc53-52b0ea3243a5.png)
